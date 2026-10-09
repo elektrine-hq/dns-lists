@@ -1,0 +1,6 @@
+# NextDNS native-tracking-domains (Sonos)
+# Source: https://raw.githubusercontent.com/nextdns/native-tracking-domains/main/domains/sonos
+# License: MIT
+# Domains: 2
+msmetrics-test.ws.sonos.com
+msmetrics.ws.sonos.com
